@@ -1,5 +1,4 @@
-# newsportal
-Deployment in AEM instance
+#Deployment in AEM instance
 Provided Maven profiles
 autoInstallBundle: Install core bundle with the maven-sling-plugin to the felix console.
 autoInstallPackage: Install the ui.content and ui.apps content package with the content-package-maven-plugin to the package manager to default author instance on localhost, port 4502. Hostname and port can be changed with the aem.host and aem.port user defined properties.
